@@ -1,7 +1,7 @@
 # Capstone Report — Structured Content Archetype Clustering
 
 - **Author:** Mahmoud Aly Fawal
-- **Lane:** Lane 3: Structured Content Archetype Clustering
+- **Lane:**  Structured Content Archetype Clustering
 - **Repo:** https://github.com/mahmoudaly76/flyrank-ml-internship
 - **Date:** October 14, 2026
 
